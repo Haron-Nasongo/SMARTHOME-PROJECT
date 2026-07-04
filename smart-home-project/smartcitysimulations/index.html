@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Smart City Management System</title>
+<title>Smart Home Management System</title>
 <link rel="stylesheet" href="style.css">
 </head>
 
@@ -33,6 +33,11 @@
 
     <button onclick="showSection('rent')">
         🏠 Rent Reminder
+    </button>
+
+    <!-- NEW FEATURE -->
+    <button onclick="showSection('security')">
+        💡 Security Lights
     </button>
 
 </div>
@@ -137,6 +142,26 @@
     </button>
 
     <div id="rentResult"></div>
+
+</div>
+
+<!-- ============================= -->
+<!-- SECURITY LIGHTS (NEW FEATURE) -->
+<!-- ============================= -->
+
+<div id="security" class="section">
+
+    <h2>💡 Automatic Security Lights</h2>
+
+    <p>
+        The system automatically controls the outdoor security lights based on the current time.
+    </p>
+
+    <button onclick="checkSecurityLights()">
+        Check Security Lights
+    </button>
+
+    <div id="securityResult"></div>
 
 </div>
 

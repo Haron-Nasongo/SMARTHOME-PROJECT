@@ -222,3 +222,30 @@ function checkRent(){
         ${status}
         `;
 }
+function checkSecurityLights() {
+
+    const now = new Date();
+    const hour = now.getHours();
+
+    let status;
+    let mode;
+    let brightness;
+
+    if (hour >= 18 || hour < 6) {
+        status = "🟢 ON";
+        mode = "NIGHT MODE";
+        brightness = "40%";
+    } else {
+        status = "🔴 OFF";
+        mode = "DAY MODE";
+        brightness = "0%";
+    }
+
+    document.getElementById("securityResult").innerHTML = `
+        <h3>💡 Security Lights</h3>
+        <p><strong>Status:</strong> ${status}</p>
+        <p><strong>Mode:</strong> ${mode}</p>
+        <p><strong>Brightness:</strong> ${brightness}</p>
+        <p><strong>Current Time:</strong> ${now.toLocaleTimeString()}</p>
+    `;
+}

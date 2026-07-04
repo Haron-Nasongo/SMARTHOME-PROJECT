@@ -6,7 +6,6 @@ body{
     background-repeat: no-repeat;
     background-position: center;
     min-height: 100vh;
-
 }
 
 header{
@@ -32,10 +31,12 @@ header{
     cursor:pointer;
     border-radius:10px;
     font-size:16px;
+    transition:0.3s;
 }
 
 .menu button:hover{
     background:#005fa3;
+    transform:scale(1.05);
 }
 
 .section{
@@ -58,6 +59,8 @@ input{
     padding:10px;
     margin:10px 0;
     box-sizing:border-box;
+    border:1px solid #ccc;
+    border-radius:5px;
 }
 
 .section button{
@@ -67,6 +70,7 @@ input{
     padding:10px 20px;
     cursor:pointer;
     border-radius:6px;
+    transition:0.3s;
 }
 
 .section button:hover{
@@ -82,4 +86,66 @@ input{
     background:#f1f1f1;
     padding:15px;
     border-radius:8px;
+}
+
+/* ==========================================
+   SMART SECURITY LIGHTS
+========================================== */
+
+#security{
+    border-top:6px solid #ff9800;
+}
+
+#security h2{
+    color:#ff9800;
+}
+
+#security button{
+    background:#ff9800;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+#security button:hover{
+    background:#e68900;
+}
+
+#securityResult{
+    margin-top:20px;
+    background:#fff8e1;
+    border-left:6px solid #ff9800;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+    line-height:1.8;
+    font-size:16px;
+}
+
+#securityResult h3{
+    color:#ff9800;
+    text-align:center;
+    margin-top:0;
+}
+
+#securityResult p{
+    margin:8px 0;
+}
+
+#securityResult hr{
+    border:1px solid #ddd;
+    margin:15px 0;
+}
+
+/* Make the Security Lights menu button orange */
+
+.menu button:last-child{
+    background:#ff9800;
+}
+
+.menu button:last-child:hover{
+    background:#e68900;
 }
